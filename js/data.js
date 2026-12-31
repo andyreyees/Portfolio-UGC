@@ -27,9 +27,12 @@ const DATOS = {
     {
       nombre: "Experiencias y vlogs", slug: "vlogs", icono: "video",
       videos: [
-        { url: "" },
-        { url: "" },
-        { url: "https://www.instagram.com/p/DeLDVBDgAYt/" }
+        { url: "https://www.instagram.com/p/DeLDVBDgAYt/" },
+        { url: "https://www.instagram.com/reel/DgrIc0UOtgk/" },
+        { url: "https://www.instagram.com/reel/DgLyjd9AXjA/" },
+        { url: "https://www.instagram.com/reel/DWkA0FBkthm/" },
+        { url: "https://www.instagram.com/reel/Dg26g45Sns9/" },
+        { url: "https://www.instagram.com/reel/DSlCRN5ktE3/" }
       ]
     },
     {
