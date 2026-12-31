@@ -1,0 +1,115 @@
+// Todo lo que cambia seguido vive aquí: videos, marcas, números y contacto.
+// El HTML y main.js casi no hay que tocarlos.
+
+const DATOS = {
+
+  // ---------- VIDEOS ----------
+  // En "url" va una de estas cosas y el video se reproduce dentro de la página:
+  //   - un archivo mío:  "assets/video/vlog-1.mp4"
+  //   - YouTube (normal o shorts):  "https://www.youtube.com/watch?v=XXXX"
+  //   - TikTok:  "https://www.tiktok.com/@andy.reyyes/video/1234567890"
+  //   - Instagram (reel o post):  "https://www.instagram.com/reel/XXXX/"
+  //   - Google Drive:  "https://drive.google.com/file/d/XXXX/view"
+  // Si es un link de otra cosa, se abre en otra pestaña. Sin url no pasa nada al tocarlo.
+  //
+  // Los videos de YouTube normales son horizontales; si alguno de mis archivos
+  // también lo es, le agrego  formato: "horizontal"
+  //
+  // Cada categoría tiene un ícono de pixel (video, laptop, pizza, ticket, lata, caja).
+  // Si un video necesita otro, le pongo  icono: "camara"  (hay: bolt, camara, mic, caja,
+  // telefono, laptop, pizza, ticket, lata, video, gamepad, floppy, chispa).
+  //
+  // MINIATURAS: se buscan solas en assets/img/thumbs/ con el nombre <slug>-<número>
+  // (vlogs-1.jpg, comida-2.jpg, etc). Sirve .jpg, .png o .webp.
+  // Si no hay imagen y el video es un archivo mío, se usa su primer cuadro.
+  // Si no, se queda el ícono.
+  categorias: [
+    {
+      nombre: "Experiencias y vlogs", slug: "vlogs", icono: "video",
+      videos: [
+        { url: "" },
+        { url: "" },
+        { url: "https://www.instagram.com/p/DeLDVBDgAYt/" }
+      ]
+    },
+    {
+      nombre: "Universidad", slug: "universidad", icono: "laptop",
+      videos: [
+        { url: "https://www.instagram.com/p/DYLa5MHsZHO/" },
+        { url: "https://www.instagram.com/p/Df7YQLZMdpD/" },
+        { url: "https://www.instagram.com/p/DccTo_FupIC/" },
+        { url: "https://www.instagram.com/p/DfAVQG5qRpu/" }
+      ]
+    },
+    {
+      nombre: "Restaurantes y comida", slug: "comida", icono: "pizza",
+      videos: [
+        { url: "" },
+        { url: "" },
+        { url: "" }
+      ]
+    },
+    {
+      nombre: "Conciertos", slug: "conciertos", icono: "ticket",
+      videos: [
+        { url: "" },
+        { url: "" },
+        { url: "" }
+      ]
+    },
+    {
+      nombre: "Bebidas y energía", slug: "bebidas", icono: "lata",
+      videos: [
+        { url: "" },
+        { url: "" },
+        { url: "" }
+      ]
+    },
+    {
+      nombre: "Unboxings", slug: "unboxings", icono: "caja",
+      videos: [
+        { url: "" },
+        { url: "" },
+        { url: "" }
+      ]
+    }
+  ],
+
+  // ---------- NÚMEROS ----------
+  // A las marcas les importan. Si la lista está vacía, la franja no aparece.
+  // Ejemplo (borrar las // para usarlo):
+  //   { valor: 25, sufijo: "K", etiqueta: "seguidores en TikTok" },
+  //   { valor: 100, sufijo: "K", etiqueta: "vistas en mi mejor video" },
+  numeros: [],
+
+  // ---------- MARCAS ----------
+  // El logo es opcional: "assets/img/logos/maxxx.png".
+  // Pedir permiso a cada marca antes de poner su logo.
+  // Salen 5 por fila en compu, 3 en tablet y 2 en celular; las que agregue se acomodan solas.
+  marcas: [
+    { nombre: "Maxxx Energy",            logo: "assets/img/logos/maxxx.png" },
+    { nombre: "Buenazo Bowls",           logo: "assets/img/logos/buenazo.png" },
+    { nombre: "Central of Burgers",      logo: "assets/img/logos/central.png" },
+    { nombre: "Centenario Pizza",        logo: "assets/img/logos/centenario.png" },
+    { nombre: "ULACIT · Falcon Creator", logo: "assets/img/logos/ulacit.png" },
+    { nombre: "Fanáticos Sport Bar", logo: "assets/img/logos/fanaticos.png" },
+    // { nombre: "Marca",  logo: "" },
+    // { nombre: "Marca",  logo: "" },
+    // { nombre: "Marca",  logo: "" },
+    // { nombre: "Marca",  logo: "" },
+    // { nombre: "Marca",  logo: "" },
+    // { nombre: "Marca",  logo: "" },
+    // { nombre: "Marca",  logo: "" },
+    // { nombre: "Marca",  logo: "" },
+  ],
+
+
+  // ---------- CONTACTO ----------
+  contacto: [
+    { nombre: "Instagram", icono: "insta", url: "https://www.instagram.com/andy.reyyes/" },
+    { nombre: "TikTok",    icono: "nota", url: "https://www.tiktok.com/@andy.reyyes" },
+    { nombre: "YouTube",   icono: "yt",  url: "https://www.youtube.com/@andyreyesg" },
+    { nombre: "Correo",    icono: "sobre",  url: "mailto:andy.reyes.garcia1@gmail.com" },
+    { nombre: "WhatsApp",  icono: "chat", url: "https://wa.me/qr/ZOOKVFELFYN5E1?s=p" }
+  ]
+};

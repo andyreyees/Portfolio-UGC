@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0df">
+  <title>Andy Reyes — Creador UGC</title>
+  <meta name="description" content="Andy Reyes, creador UGC de San José, Costa Rica. Videos de comida, universidad, conciertos y vida diaria para marcas.">
+
+  <!-- para cuando se comparta el link en redes -->
+  <meta property="og:title" content="Andy Reyes — Creador UGC">
+  <meta property="og:description" content="Videos para marcas, hechos con mi teléfono y a mi manera.">
+  <meta property="og:type" content="website">
+  <!-- falta la imagen: <meta property="og:image" content="https://MI-DOMINIO/assets/img/og-image.jpg"> -->
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preload" as="image" href="assets/img/andy.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- íconos de pixel, se usan con <svg class="ico"><use href="#i-nombre"/></svg> -->
+  <svg class="sprite" aria-hidden="true"><symbol id="i-bolt" viewBox="0 0 16 16"><path d="M10 0h3v1h-3zM9 1h3v1h-3zM8 2h4v1h-4zM8 3h3v1h-3zM7 4h4v1h-4zM6 5h4v1h-4zM5 6h9v1h-9zM5 7h8v1h-8zM4 8h8v1h-8zM3 9h8v1h-8zM7 10h3v1h-3zM6 11h4v1h-4zM6 12h3v1h-3zM6 13h2v1h-2zM5 14h2v1h-2zM5 15h1v1h-1z"/></symbol><symbol id="i-gamepad" viewBox="0 0 16 16"><path d="M2 4h12v1h-12zM1 5h14v1h-14zM1 6h14v1h-14zM0 7h4v1h-4zM5 7h5v1h-5zM11 7h5v1h-5zM0 8h3v1h-3zM6 8h5v1h-5zM12 8h4v1h-4zM0 9h4v1h-4zM5 9h7v1h-7zM13 9h3v1h-3zM0 10h16v1h-16zM0 11h16v1h-16zM0 12h16v1h-16zM1 13h14v1h-14z"/></symbol><symbol id="i-cursor" viewBox="0 0 16 16"><path d="M2 0h1v1h-1zM2 1h2v1h-2zM2 2h3v1h-3zM2 3h4v1h-4zM2 4h5v1h-5zM2 5h6v1h-6zM2 6h7v1h-7zM2 7h8v1h-8zM2 8h9v1h-9zM2 9h10v1h-10zM2 10h7v1h-7zM2 11h3v1h-3zM6 11h3v1h-3zM2 12h2v1h-2zM6 12h4v1h-4zM2 13h1v1h-1zM7 13h3v1h-3zM7 14h4v1h-4zM8 15h1v1h-1z"/></symbol><symbol id="i-floppy" viewBox="0 0 16 16"><path d="M1 1h2v1h-2zM12 1h3v1h-3zM1 2h2v1h-2zM8 2h3v1h-3zM12 2h3v1h-3zM1 3h2v1h-2zM8 3h3v1h-3zM12 3h3v1h-3zM1 4h2v1h-2zM8 4h3v1h-3zM12 4h3v1h-3zM1 5h2v1h-2zM12 5h3v1h-3zM1 6h14v1h-14zM1 7h14v1h-14zM1 8h14v1h-14zM1 9h2v1h-2zM13 9h2v1h-2zM1 10h2v1h-2zM4 10h8v1h-8zM13 10h2v1h-2zM1 11h2v1h-2zM13 11h2v1h-2zM1 12h2v1h-2zM13 12h2v1h-2zM1 13h2v1h-2zM13 13h2v1h-2zM1 14h14v1h-14z"/></symbol><symbol id="i-camara" viewBox="0 0 16 16"><path d="M5 2h6v1h-6zM5 3h6v1h-6zM1 4h14v1h-14zM1 5h5v1h-5zM10 5h5v1h-5zM1 6h4v1h-4zM11 6h4v1h-4zM1 7h3v1h-3zM7 7h2v1h-2zM12 7h3v1h-3zM1 8h3v1h-3zM6 8h4v1h-4zM12 8h3v1h-3zM1 9h3v1h-3zM6 9h4v1h-4zM12 9h3v1h-3zM1 10h3v1h-3zM7 10h2v1h-2zM12 10h3v1h-3zM1 11h4v1h-4zM11 11h4v1h-4zM1 12h5v1h-5zM10 12h5v1h-5zM1 13h14v1h-14z"/></symbol><symbol id="i-mic" viewBox="0 0 16 16"><path d="M5 0h6v1h-6zM5 1h6v1h-6zM5 2h6v1h-6zM5 3h6v1h-6zM5 4h6v1h-6zM2 5h2v1h-2zM5 5h6v1h-6zM12 5h2v1h-2zM2 6h2v1h-2zM5 6h6v1h-6zM12 6h2v1h-2zM2 7h2v1h-2zM5 7h6v1h-6zM12 7h2v1h-2zM2 8h2v1h-2zM6 8h4v1h-4zM12 8h2v1h-2zM2 9h12v1h-12zM3 10h10v1h-10zM7 11h2v1h-2zM7 12h2v1h-2zM7 13h2v1h-2zM4 14h8v1h-8z"/></symbol><symbol id="i-caja" viewBox="0 0 16 16"><path d="M0 2h16v1h-16zM0 3h16v1h-16zM0 4h16v1h-16zM0 5h16v1h-16zM1 7h14v1h-14zM1 8h14v1h-14zM1 9h5v1h-5zM10 9h5v1h-5zM1 10h5v1h-5zM10 10h5v1h-5zM1 11h14v1h-14zM1 12h14v1h-14zM1 13h14v1h-14zM1 14h14v1h-14z"/></symbol><symbol id="i-telefono" viewBox="0 0 16 16"><path d="M4 0h8v1h-8zM4 1h8v1h-8zM4 2h1v1h-1zM11 2h1v1h-1zM4 3h1v1h-1zM11 3h1v1h-1zM4 4h1v1h-1zM7 4h1v1h-1zM11 4h1v1h-1zM4 5h1v1h-1zM7 5h2v1h-2zM11 5h1v1h-1zM4 6h1v1h-1zM7 6h3v1h-3zM11 6h1v1h-1zM4 7h1v1h-1zM7 7h5v1h-5zM4 8h1v1h-1zM7 8h3v1h-3zM11 8h1v1h-1zM4 9h1v1h-1zM7 9h2v1h-2zM11 9h1v1h-1zM4 10h1v1h-1zM7 10h1v1h-1zM11 10h1v1h-1zM4 11h1v1h-1zM11 11h1v1h-1zM4 12h1v1h-1zM11 12h1v1h-1zM4 13h8v1h-8zM4 14h8v1h-8zM4 15h8v1h-8z"/></symbol><symbol id="i-play" viewBox="0 0 16 16"><path d="M4 1h1v1h-1zM4 2h2v1h-2zM4 3h4v1h-4zM4 4h5v1h-5zM4 5h7v1h-7zM4 6h8v1h-8zM4 7h10v1h-10zM4 8h9v1h-9zM4 9h7v1h-7zM4 10h6v1h-6zM4 11h5v1h-5zM4 12h4v1h-4zM4 13h2v1h-2zM4 14h1v1h-1z"/></symbol><symbol id="i-laptop" viewBox="0 0 16 16"><path d="M2 2h12v1h-12zM2 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM13 4h1v1h-1zM2 5h1v1h-1zM13 5h1v1h-1zM2 6h1v1h-1zM5 6h6v1h-6zM13 6h1v1h-1zM2 7h1v1h-1zM13 7h1v1h-1zM2 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM13 9h1v1h-1zM2 10h12v1h-12zM0 12h16v1h-16zM0 13h16v1h-16z"/></symbol><symbol id="i-pizza" viewBox="0 0 16 16"><path d="M0 2h16v1h-16zM1 3h14v1h-14zM2 5h12v1h-12zM2 6h3v1h-3zM6 6h3v1h-3zM10 6h4v1h-4zM3 7h10v1h-10zM4 8h9v1h-9zM4 9h3v1h-3zM8 9h4v1h-4zM5 10h7v1h-7zM6 11h5v1h-5zM6 12h2v1h-2zM9 12h2v1h-2zM7 13h3v1h-3zM7 14h3v1h-3zM8 15h1v1h-1z"/></symbol><symbol id="i-ticket" viewBox="0 0 16 16"><path d="M0 3h16v1h-16zM0 4h10v1h-10zM11 4h5v1h-5zM0 5h16v1h-16zM0 6h3v1h-3zM8 6h2v1h-2zM11 6h5v1h-5zM2 7h12v1h-12zM2 8h8v1h-8zM11 8h3v1h-3zM0 9h3v1h-3zM7 9h9v1h-9zM0 10h10v1h-10zM11 10h5v1h-5zM0 11h16v1h-16zM0 12h16v1h-16z"/></symbol><symbol id="i-lata" viewBox="0 0 16 16"><path d="M3 1h10v1h-10zM3 2h10v1h-10zM4 3h8v1h-8zM4 4h8v1h-8zM4 6h8v1h-8zM4 7h2v1h-2zM10 7h2v1h-2zM4 8h2v1h-2zM10 8h2v1h-2zM4 9h8v1h-8zM4 10h8v1h-8zM4 12h8v1h-8zM4 13h8v1h-8zM4 14h8v1h-8z"/></symbol><symbol id="i-video" viewBox="0 0 16 16"><path d="M15 3h1v1h-1zM0 4h11v1h-11zM14 4h2v1h-2zM0 5h11v1h-11zM12 5h4v1h-4zM0 6h16v1h-16zM0 7h16v1h-16zM0 8h16v1h-16zM0 9h16v1h-16zM0 10h16v1h-16zM0 11h11v1h-11zM12 11h4v1h-4zM0 12h11v1h-11zM14 12h2v1h-2zM15 13h1v1h-1z"/></symbol><symbol id="i-sobre" viewBox="0 0 16 16"><path d="M0 3h16v1h-16zM0 4h2v1h-2zM14 4h2v1h-2zM0 5h1v1h-1zM2 5h2v1h-2zM12 5h2v1h-2zM15 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM11 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM5 7h2v1h-2zM9 7h2v1h-2zM15 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM7 8h2v1h-2zM11 8h1v1h-1zM15 8h1v1h-1zM0 9h1v1h-1zM3 9h1v1h-1zM12 9h1v1h-1zM15 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM15 10h1v1h-1zM0 11h2v1h-2zM14 11h2v1h-2zM0 12h16v1h-16z"/></symbol><symbol id="i-chat" viewBox="0 0 16 16"><path d="M0 1h16v1h-16zM0 2h16v1h-16zM0 3h16v1h-16zM0 4h16v1h-16zM0 5h4v1h-4zM6 5h1v1h-1zM9 5h1v1h-1zM12 5h4v1h-4zM0 6h4v1h-4zM6 6h1v1h-1zM9 6h1v1h-1zM12 6h4v1h-4zM0 7h16v1h-16zM0 8h16v1h-16zM0 9h16v1h-16zM0 10h16v1h-16zM2 11h5v1h-5zM2 12h4v1h-4zM2 13h3v1h-3zM2 14h2v1h-2zM2 15h1v1h-1z"/></symbol><symbol id="i-insta" viewBox="0 0 16 16"><path d="M0 0h16v1h-16zM0 1h16v1h-16zM0 2h2v1h-2zM14 2h2v1h-2zM0 3h2v1h-2zM11 3h2v1h-2zM14 3h2v1h-2zM0 4h2v1h-2zM6 4h4v1h-4zM11 4h2v1h-2zM14 4h2v1h-2zM0 5h2v1h-2zM5 5h6v1h-6zM14 5h2v1h-2zM0 6h2v1h-2zM4 6h3v1h-3zM9 6h3v1h-3zM14 6h2v1h-2zM0 7h2v1h-2zM4 7h2v1h-2zM10 7h2v1h-2zM14 7h2v1h-2zM0 8h2v1h-2zM4 8h2v1h-2zM10 8h2v1h-2zM14 8h2v1h-2zM0 9h2v1h-2zM4 9h3v1h-3zM9 9h3v1h-3zM14 9h2v1h-2zM0 10h2v1h-2zM5 10h6v1h-6zM14 10h2v1h-2zM0 11h2v1h-2zM6 11h4v1h-4zM14 11h2v1h-2zM0 12h2v1h-2zM14 12h2v1h-2zM0 13h2v1h-2zM14 13h2v1h-2zM0 14h16v1h-16zM0 15h16v1h-16z"/></symbol><symbol id="i-nota" viewBox="0 0 16 16"><path d="M5 1h3v1h-3zM5 2h6v1h-6zM5 3h9v1h-9zM5 4h9v1h-9zM5 5h9v1h-9zM5 6h3v1h-3zM10 6h4v1h-4zM5 7h3v1h-3zM13 7h1v1h-1zM5 8h3v1h-3zM3 9h5v1h-5zM2 10h6v1h-6zM1 11h7v1h-7zM1 12h6v1h-6zM2 13h4v1h-4zM3 14h2v1h-2z"/></symbol><symbol id="i-yt" viewBox="0 0 16 16"><path d="M0 3h16v1h-16zM0 4h16v1h-16zM0 5h6v1h-6zM7 5h9v1h-9zM0 6h6v1h-6zM9 6h7v1h-7zM0 7h6v1h-6zM11 7h5v1h-5zM0 8h6v1h-6zM10 8h6v1h-6zM0 9h6v1h-6zM8 9h8v1h-8zM0 10h6v1h-6zM7 10h9v1h-9zM0 11h16v1h-16zM0 12h16v1h-16z"/></symbol><symbol id="i-chispa" viewBox="0 0 16 16"><path d="M8 0h1v1h-1zM8 1h1v1h-1zM7 2h3v1h-3zM7 3h3v1h-3zM7 4h3v1h-3zM6 5h5v1h-5zM6 6h5v1h-5zM4 7h9v1h-9zM1 8h15v1h-15zM4 9h9v1h-9zM6 10h5v1h-5zM6 11h5v1h-5zM7 12h3v1h-3zM7 13h3v1h-3zM8 14h1v1h-1zM8 15h1v1h-1z"/></symbol></svg>
+
+  <a class="saltar" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio">ANDY<span>REYES</span><svg class="ico" aria-hidden="true"><use href="#i-chispa"/></svg></a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><i></i><i></i><i></i></button>
+      <nav id="main-nav" class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#que-es-ugc">¿Qué es UGC?</a>
+        <a href="#videos">Videos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#marcas">Marcas</a>
+        <a href="#contacto">Trabajemos juntos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- inicio -->
+    <section id="inicio" class="hero section">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <span class="hero-kicker">Hola, soy Andy</span>
+          <h1><span>ANDY</span><span class="boxed">REYES</span></h1>
+          <p class="hero-sub">Creador UGC · Lifestyle · San José, Costa Rica</p>
+          <p class="hero-line">Hago videos para marcas, con mi teléfono y a mi manera.</p>
+          <a class="sticker-button" href="#contacto">Trabajemos juntos →</a>
+        </div>
+
+        <div class="hero-photo-area">
+          <img class="hero-photo" src="assets/img/andy.jpg" alt="Andy Reyes" width="900" height="1125" fetchpriority="high">
+          <span class="hero-sticker bolt" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg></span>
+          <span class="hero-sticker game" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-gamepad"/></svg></span>
+          <span class="hero-sticker cursor" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-cursor"/></svg></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>UGC · COMIDA · ENERGÍA · VLOGS · U · CONCIERTOS</span>
+        <span>UGC · COMIDA · ENERGÍA · VLOGS · U · CONCIERTOS</span>
+        <span>UGC · COMIDA · ENERGÍA · VLOGS · U · CONCIERTOS</span>
+        <span>UGC · COMIDA · ENERGÍA · VLOGS · U · CONCIERTOS</span>
+      </div>
+    </div>
+
+    <!-- sobre mí -->
+    <section id="sobre-mi" class="about section">
+      <div class="shell">
+        <div class="about-head">
+          <div>
+            <span class="eyebrow">perfil</span>
+            <h2 class="section-title">SOBRE<br>MÍ</h2>
+          </div>
+          <span class="floppy" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-floppy"/></svg></span>
+        </div>
+
+        <div class="character-window">
+          <div class="window-bar">
+            <span>perfil</span>
+            <span class="window-dots" aria-hidden="true"><b></b><b></b><b></b></span>
+          </div>
+
+          <div class="perfil">
+            <!-- aquí va mi PNG sin fondo: assets/img/andy-png.png -->
+            <div class="avatar-tile" id="avatar">
+              <span class="avatar-nombre" aria-hidden="true">ANDY</span>
+              <img class="avatar-foto" src="assets/img/andy-png.png" alt="Andy Reyes">
+              <span class="avatar-vacio">TU FOTO EN PNG<br>SIN FONDO<small>assets/img/andy-png.png</small></span>
+              <span class="avatar-sticker" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg></span>
+            </div>
+
+            <div class="bio">
+              <p class="bio-intro">Soy Andy, tengo 20 años y soy de San José. Cuento mi día a día en <mark>TikTok, Instagram y YouTube</mark>.</p>
+              <p>Hago contenido lifestyle: cafés, restaurantes, planes con amigos, eventos y todo lo que me voy encontrando. Lo grabo con el teléfono y lo edito en CapCut, y trato de que suene como se lo contaría a un compa: natural, relajado, sin guion acartonado y sin cara de comercial.</p>
+              <p>También estudio Ingeniería Informática, doy charlas y soy juez en eventos de colegios, así que me siento cómodo hablando frente a una cámara y frente a un montón de gente. He trabajado con marcas como Maxxx Energy, Centenario Pizza y Central of Burgers, y soy Falcon Creator de ULACIT.</p>
+              <p class="bio-cierre">Si tenés algo que vale la pena contar, lo contamos bien.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- números (aparece solo si llenás "numeros" en data.js) -->
+    <section id="numeros" class="numeros" hidden aria-label="Números">
+      <div class="shell">
+        <div class="numeros-grid" id="numeros-grid"></div>
+      </div>
+    </section>
+
+    <!-- qué es ugc -->
+    <section id="que-es-ugc" class="ugc section">
+      <div class="shell">
+        <span class="eyebrow">en pocas palabras</span>
+        <h2 class="section-title">¿QUÉ ES<br><span class="resaltado">UGC?</span></h2>
+        <p class="ugc-intro">UGC es contenido hecho por una persona de verdad, no por una agencia. Alguien que usa el producto y cuenta cómo le fue.</p>
+
+        <div class="ugc-grid">
+          <article class="ugc-card outline-card">
+            <span class="card-sticker" aria-hidden="true">01</span>
+            <div>
+              <h3>Se siente real</h3>
+              <p>Habla una persona, no un comercial.</p>
+            </div>
+          </article>
+          <article class="ugc-card outline-card">
+            <span class="card-sticker" aria-hidden="true">02</span>
+            <div>
+              <h3>Sirve para anuncios</h3>
+              <p>Se puede usar en redes y en pauta.</p>
+            </div>
+          </article>
+          <article class="ugc-card outline-card">
+            <span class="card-sticker" aria-hidden="true">03</span>
+            <div>
+              <h3>Da confianza</h3>
+              <p>La gente le cree más a otra persona que a un logo.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- videos (se llenan desde data.js) -->
+    <section id="videos" class="videos section">
+      <div class="shell">
+        <div class="videos-head">
+          <div>
+            <span class="eyebrow">categorías</span>
+            <h2 class="section-title">MIS<br>VIDEOS</h2>
+          </div>
+          <p>Un poco de todo lo que grabo. Tocá una miniatura y el video se reproduce aquí mismo.</p>
+        </div>
+        <div class="filtros" id="filtros" role="group" aria-label="Filtrar videos por categoría"></div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <!-- servicios -->
+    <section id="servicios" class="services section">
+      <div class="shell">
+        <span class="eyebrow">qué hago</span>
+        <h2 class="section-title">LO QUE<br>HAGO</h2>
+
+        <div class="services-grid">
+          <article class="service-card outline-card">
+            <span class="level">01</span>
+            <span class="service-art" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-camara"/></svg></span>
+            <h3>Fotos UGC</h3>
+          </article>
+          <article class="service-card outline-card">
+            <span class="level">02</span>
+            <span class="service-art" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-mic"/></svg></span>
+            <h3>Videos de reviews</h3>
+          </article>
+          <article class="service-card outline-card">
+            <span class="level">03</span>
+            <span class="service-art" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-caja"/></svg></span>
+            <h3>Unboxings</h3>
+          </article>
+          <article class="service-card outline-card">
+            <span class="level">04</span>
+            <span class="service-art" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-telefono"/></svg></span>
+            <h3>Videos cortos (15 a 30 segundos)</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- marcas (se llenan desde data.js) -->
+    <section id="marcas" class="brands section">
+      <div class="shell">
+        <span class="eyebrow">con quién he trabajado</span>
+        <h2 class="section-title">MARCAS Y<br>ALIANZAS</h2>
+        <div class="brands-grid" id="brands-grid"></div>
+      </div>
+    </section>
+
+    <!-- contacto (se llena desde data.js) -->
+    <section id="contacto" class="contact section">
+      <div class="shell">
+        <span class="eyebrow">contacto</span>
+        <h2 class="section-title">¿HACEMOS<br><span>ALGO TUANIS?</span></h2>
+        <p class="contact-lede">Contame qué necesitás y lo armamos.</p>
+        <div class="contact-grid" id="contact-grid"></div>
+        <a class="sticker-button back-top" href="#inicio">Volver arriba</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <span>ANDY REYES · CREADOR UGC</span>
+      <span>SAN JOSÉ, COSTA RICA · 2026</span>
+    </div>
+  </footer>
+
+  <!-- reproductor de videos -->
+  <dialog id="visor" class="visor" aria-label="Reproductor de video">
+    <div class="visor-contenido">
+      <div class="visor-barra">
+        <span id="visor-titulo"></span>
+        <button type="button" class="visor-boton" id="visor-cerrar" aria-label="Cerrar reproductor">Cerrar</button>
+      </div>
+      <div class="visor-caja" id="visor-caja"></div>
+      <div class="visor-pie">
+        <button type="button" class="visor-boton" id="visor-prev">Anterior</button>
+        <button type="button" class="visor-boton" id="visor-next">Siguiente</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
