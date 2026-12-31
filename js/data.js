@@ -24,6 +24,17 @@ const DATOS = {
   // Si no hay imagen y el video es un archivo mío, se usa su primer cuadro.
   // Si no, se queda el ícono.
   categorias: [
+        {
+      nombre: "MAXXX ENERGY", slug: "maxxx", icono: "lata",
+      videos: [
+        { url: "https://www.tiktok.com/@maxxxenergy/video/7690995379336170758?is_from_webapp=1&sender_device=pc&web_id=7698951332112287284" },
+        { url: "https://www.tiktok.com/@andy.reyyes/video/7588720741026155787?is_from_webapp=1&sender_device=pc&web_id=7698951332112287284" },
+        { url: "https://www.tiktok.com/@andy.reyyes/video/7557181742482869515?is_from_webapp=1&sender_device=pc&web_id=7698951332112287284" },
+        { url: "https://www.instagram.com/p/DRkPQQxjnhl/" },
+        { url: "https://www.instagram.com/p/DRkO1ZujsNZ/" },
+        { url: "https://www.instagram.com/p/DSqVj43kqFR/" }
+      ]
+    },
     {
       nombre: "Experiencias y vlogs", slug: "vlogs", icono: "video",
       videos: [
@@ -49,9 +60,11 @@ const DATOS = {
     {
       nombre: "Restaurantes y comida", slug: "comida", icono: "pizza",
       videos: [
-        { url: "" },
-        { url: "" },
+        { url: "https://www.instagram.com/reel/DdDJP9SgJql/" },
+        { url: "https://www.instagram.com/reel/Dfx0liRqFsY/" },
+        { url: "https://www.instagram.com/reel/DgVtpk9ScQ5/" },
         { url: "" }
+
       ]
     },
     {
@@ -65,30 +78,38 @@ const DATOS = {
         { url: "https://www.instagram.com/reel/DQ2ZulqEoza/" }
       ]
     },
-    {
-      nombre: "MAXXX ENERGY", slug: "bebidas", icono: "lata",
-      videos: [
-        { url: "" },
-        { url: "" },
-        { url: "" }
-      ]
-    },
-    {
+      {
       nombre: "Unboxings", slug: "unboxings", icono: "caja",
       videos: [
         { url: "https://www.instagram.com/reel/DOhSnbVDi9V/" },
         { url: "https://www.instagram.com/reel/DV9zh4Rjs_P/" },
-        { url: "https://www.instagram.com/reel/DhL9cefyvcN/" }
+        { url: "https://www.instagram.com/reel/DhL9cefyvcN/" },
+        { url: "" },
+        { url: "" }
       ]
     },
       {
       nombre: "Humor", slug: "humor", icono: "chispa",
       videos: [
-        { url: "" },
-        { url: "" },
+        { url: "https://www.instagram.com/p/DaegZhkO1c-/" },
+        { url: "https://www.instagram.com/p/DgfWSJ2xogf/" },
+        { url: "https://www.instagram.com/p/Dhlufnjya1p/" }
+      ]
+    },
+      {
+      nombre: "GRWM", slug: "grwm", icono: "",
+      videos: [
+        { url: "https://www.tiktok.com/@andy.reyyes/video/7617573274595200276" },
         { url: "" }
       ]
-    }
+    },
+      {
+      nombre: "Photoshoots", slug: "photoshoots", icono: "camara",
+      videos: [
+        { url: "https://www.instagram.com/p/DaMBUFUOFnJ/" },
+        { url: "https://www.instagram.com/p/DbWx1qwOF1y/" }
+      ]
+    },
   ],
 
   // ---------- NÚMEROS ----------
