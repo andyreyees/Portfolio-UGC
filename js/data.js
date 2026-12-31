@@ -38,7 +38,9 @@ const DATOS = {
         { url: "https://www.instagram.com/p/DYLa5MHsZHO/" },
         { url: "https://www.instagram.com/p/Df7YQLZMdpD/" },
         { url: "https://www.instagram.com/p/DccTo_FupIC/" },
-        { url: "https://www.instagram.com/p/DfAVQG5qRpu/" }
+        { url: "https://www.instagram.com/p/DfAVQG5qRpu/" },
+        { url: "https://www.instagram.com/p/Dbj_lxwOMIt/" },
+        { url: "https://www.instagram.com/p/DhlFbbWB4EE/" }
       ]
     },
     {
