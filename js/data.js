@@ -57,13 +57,16 @@ const DATOS = {
     {
       nombre: "Conciertos", slug: "conciertos", icono: "ticket",
       videos: [
-        { url: "" },
-        { url: "" },
-        { url: "" }
+        { url: "https://www.instagram.com/reel/DWct4NcDvxl/" },
+        { url: "https://www.instagram.com/reel/DWPZgjUEuUq/" },
+        { url: "https://www.instagram.com/reel/DW-IRviDlek/" },
+        { url: "https://www.instagram.com/reel/DZS-7Mdq0b0/" },
+        { url: "https://www.instagram.com/reel/DfQinHJur7V/" },
+        { url: "https://www.instagram.com/reel/DQ2ZulqEoza/" }
       ]
     },
     {
-      nombre: "Bebidas y energía", slug: "bebidas", icono: "lata",
+      nombre: "MAXXX ENERGY", slug: "bebidas", icono: "lata",
       videos: [
         { url: "" },
         { url: "" },
@@ -72,6 +75,14 @@ const DATOS = {
     },
     {
       nombre: "Unboxings", slug: "unboxings", icono: "caja",
+      videos: [
+        { url: "https://www.instagram.com/reel/DOhSnbVDi9V/" },
+        { url: "https://www.instagram.com/reel/DV9zh4Rjs_P/" },
+        { url: "https://www.instagram.com/reel/DhL9cefyvcN/" }
+      ]
+    },
+      {
+      nombre: "Humor", slug: "humor", icono: "chispa",
       videos: [
         { url: "" },
         { url: "" },
