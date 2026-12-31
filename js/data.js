@@ -129,7 +129,7 @@ const DATOS = {
     { nombre: "Central of Burgers",      logo: "assets/img/logos/central.png" },
     { nombre: "Centenario Pizza",        logo: "assets/img/logos/centenario.png" },
     { nombre: "ULACIT · Falcon Creator", logo: "assets/img/logos/ulacit.png" },
-    { nombre: "Fanáticos Sport Bar", logo: "assets/img/logos/fanaticos.png" },
+    // { nombre: "Fanáticos Sport Bar", logo: "assets/img/logos/fanaticos.png" },
     // { nombre: "Marca",  logo: "" },
     // { nombre: "Marca",  logo: "" },
     // { nombre: "Marca",  logo: "" },
