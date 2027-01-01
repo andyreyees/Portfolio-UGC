@@ -63,7 +63,7 @@ const DATOS = {
         { url: "https://www.instagram.com/reel/DdDJP9SgJql/" },
         { url: "https://www.instagram.com/reel/Dfx0liRqFsY/" },
         { url: "https://www.instagram.com/reel/DgVtpk9ScQ5/" },
-        { url: "" }
+        //{ url: "" }
 
       ]
     },
@@ -84,8 +84,8 @@ const DATOS = {
         { url: "https://www.instagram.com/reel/DOhSnbVDi9V/" },
         { url: "https://www.instagram.com/reel/DV9zh4Rjs_P/" },
         { url: "https://www.instagram.com/reel/DhL9cefyvcN/" },
-        { url: "" },
-        { url: "" }
+        //{ url: "" },
+        //{ url: "" }
       ]
     },
       {
