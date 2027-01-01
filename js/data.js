@@ -57,17 +57,7 @@ const DATOS = {
         { url: "https://www.instagram.com/p/DhlFbbWB4EE/" }
       ]
     },
-    {
-      nombre: "Restaurantes y comida", slug: "comida", icono: "pizza",
-      videos: [
-        { url: "https://www.instagram.com/reel/DdDJP9SgJql/" },
-        { url: "https://www.instagram.com/reel/Dfx0liRqFsY/" },
-        { url: "https://www.instagram.com/reel/DgVtpk9ScQ5/" },
-        //{ url: "" }
-
-      ]
-    },
-    {
+      {
       nombre: "Conciertos", slug: "conciertos", icono: "ticket",
       videos: [
         { url: "https://www.instagram.com/reel/DWct4NcDvxl/" },
@@ -76,6 +66,16 @@ const DATOS = {
         { url: "https://www.instagram.com/reel/DZS-7Mdq0b0/" },
         { url: "https://www.instagram.com/reel/DfQinHJur7V/" },
         { url: "https://www.instagram.com/reel/DQ2ZulqEoza/" }
+      ]
+    },
+    {
+      nombre: "Restaurantes y comida", slug: "comida", icono: "pizza",
+      videos: [
+        { url: "https://www.instagram.com/reel/DdDJP9SgJql/" },
+        { url: "https://www.instagram.com/reel/Dfx0liRqFsY/" },
+        { url: "https://www.instagram.com/reel/DgVtpk9ScQ5/" },
+        //{ url: "" }
+
       ]
     },
       {
@@ -93,7 +93,8 @@ const DATOS = {
       videos: [
         { url: "https://www.instagram.com/p/DaegZhkO1c-/" },
         { url: "https://www.instagram.com/p/DgfWSJ2xogf/" },
-        { url: "https://www.instagram.com/p/Dhlufnjya1p/" }
+        { url: "https://www.instagram.com/p/Dhlufnjya1p/" },
+        { url: "https://www.instagram.com/p/DhoHWsCKa8Z/" }
       ]
     },
       {
